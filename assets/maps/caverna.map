@@ -1,0 +1,123 @@
+# Gerado por tools/gerar_mapas.py
+name=Caverna Cristalina
+size=60 46
+music=caverna
+ambient=110
+start=30 41
+[ground]
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+ccccccccccccccccccccccccccccccccccccccccccccc~~~~~cccccccccc
+cccccccccccccccccccccccccccccccccccccccccccc~~~~~~~ccccccccc
+cccccccccccccccccccccccccccccccccccccccccccc~~~~~~~ccccccccc
+cccccccccccccccccccccccccccccccccccccccccccc~~~~~~~ccccccccc
+ccccccccccccccccccccccccccccccccccccccccccccc~~~~~cccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+[objects]
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW
+WWWWWWWWWWWWWWWWWWWWW............WWWWWWWWWWWWWWWWWWWWWWWWWWW
+WWWWWWWWWWWWWWWWWWWWW..w......x..WWWWWWWWWWWWWWWWWWWWWWWWWWW
+WWWWWWWWWWWWWWWWWWWWW............WWWWWWWWWWWWWWWWWWWWWWWWWWW
+WWWWWWWWWWWWWWWWWWWWW.x.....w..........................WWWWW
+WWWWWWWWWWWWWWWWWWWWW........................k.........WWWWW
+WWWWWWWWWWWWWWWWWWWWW.....x.................k..........WWWWW
+WWWWWWWWWWWWWWWWWWWWW............WWWWWWWWW.............WWWWW
+WWWWWWWWWWWWWWWWWWWWW............WWWWWWWWW.............WWWWW
+WWWWW..............WWWWWWW...WWWWWWWWWWWWW.............WWWWW
+WWWWW...X..........WWWWWWW...WWWWWWWWWWWWW..........k..WWWWW
+WWWWW......x.......WWWWWWW...WWWWWWWWWWWWW.k.....k.....WWWWW
+WWWWW..............WWWWWWW...WWWWWWWWWWWWW...........k.WWWWW
+WWWWW..............WWWWWWW...WWWWWWWWWWWWW.............WWWWW
+WWWWW.w............WWWWWWW...WWWWWWWWWWWWW.k...........WWWWW
+WWWWW..........w...WWWW..............WWWWW.............WWWWW
+WWWWW.....X....w...WWWW...........k..WWWWWWWWWW...WWWWWWWWWW
+WWWWW...x...x......WWWW.........X....WWWWWWWWWW...WWWWWWWWWW
+WWWWW.......w......WWWW..........k...WWWWWWWWWW...WWWWWWWWWW
+WWWWW............................k...WWWWWWWWWW...WWWWWWWWWW
+WWWWWWWWWWW.......................k..WWWWWWWWWW...WWWWWWWWWW
+WWWWWWWWWWWW.........................WWWWWWWWWW...WWWWWWWWWW
+WWWWWWWWWWWWWWWWWWWWWWW..............WWWWWWWWWW...WWWWWWWWWW
+WWWWWWWWWWWWWWWWWWWWWWW..............WWWWWWWWWW...WWWWWWWWWW
+WWWWWWWWWWWWWWWWWWWWWWW..............WWWWWWWWWW...WWWWWWWWWW
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWW...WWWWWWWWWWWWWWW...WWWWWWWWWW
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWW...WWWWWWWWWWWWWWW...WWWWWWWWWW
+WWWWWWWW.............WWWWWWWW...WWWWWWWW..............WWWWWW
+WWWWWWWW.............WWWWWWWW...WWWWWWWW............k.WWWWWW
+WWWWWWWW....w........WWWWWWWW...WWWWWWWW..............WWWWWW
+WWWWWWWW...w....w....WWWWWWWW...WWWWWWWW...........k..WWWWWW
+WWWWWWWW.............WWWWWWWW...WWWWWWWW..............WWWWWW
+WWWWWWWW..X.w........WWWWWWWW...WWWWWWWW..............WWWWWW
+WWWWWWWW........w....WWWWWWWW...WWWWWWWW..............WWWWWW
+WWWWWWWW.............WWWW...........WWWW..............WWWWWW
+WWWWWWWW.............WWWW...........WWWW........X.....WWWWWW
+WWWWWWWWWWWWW...WWWWWWWWW...........WWWW..............WWWWWW
+WWWWWWWWWWWWW....................................WWWWWWWWWWW
+WWWWWWWWWWWWW....................................WWWWWWWWWWW
+WWWWWWWWWWWWWW..................................WWWWWWWWWWWW
+WWWWWWWWWWWWWWWWWWWWWWWWW...........WWWWWWWWWWWWWWWWWWWWWWWW
+WWWWWWWWWWWWWWWWWWWWWWWWW...........WWWWWWWWWWWWWWWWWWWWWWWW
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWW>>>WWWWWWWWWWWWWWWWWWWWWWWWWWWW
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW
+[entities]
+warp 29 44 3 1 floresta 36 4 down
+chest 48 8 cristal 1 10
+chest 7 13 eter 2 11
+chest 31 4 escudo_ferro 1 12
+enemy morcego 12 31
+enemy morcego 19 29
+enemy morcego 13 34
+enemy morcego 46 38
+enemy morcego 50 37
+enemy morcego 41 38
+enemy morcego 35 25
+enemy morcego 27 23
+enemy esqueleto 15 14
+enemy esqueleto 9 17
+enemy esqueleto 9 19
+enemy esqueleto 46 14
+enemy esqueleto 47 6
+enemy esqueleto 51 11
+enemy esqueleto 21 9
+enemy esqueleto 30 5
+enemy slime 25 41
+enemy slime 32 41

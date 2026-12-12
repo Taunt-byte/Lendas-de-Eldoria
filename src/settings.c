@@ -6,6 +6,8 @@
 #include <stdlib.h>
 #include <string.h>
 
+#include "paths.h"
+
 void settings_set_defaults(Settings *s)
 {
     s->window_width  = 1280;
@@ -57,8 +59,6 @@ bool settings_load(Settings *s, const char *path)
 {
     FILE *file = fopen(path, "r");
     if (file == NULL) {
-        SDL_LogWarn(SDL_LOG_CATEGORY_APPLICATION,
-                    "Arquivo de configuracao nao encontrado: %s (usando padroes)", path);
         return false;
     }
 
@@ -107,5 +107,42 @@ bool settings_load(Settings *s, const char *path)
 
     fclose(file);
     SDL_Log("Configuracoes carregadas de %s", path);
+    return true;
+}
+
+void settings_load_all(Settings *s)
+{
+    char path[512];
+    settings_set_defaults(s);
+    if (paths_build(path, sizeof path, "config/settings.ini") && !settings_load(s, path)) {
+        SDL_LogWarn(SDL_LOG_CATEGORY_APPLICATION,
+                    "config/settings.ini nao encontrado (usando padroes)");
+    }
+    if (paths_build(path, sizeof path, "saves/settings.ini")) {
+        settings_load(s, path);
+    }
+}
+
+bool settings_save_user(const Settings *s)
+{
+    char path[512];
+    paths_ensure_dir("saves");
+    if (!paths_build(path, sizeof path, "saves/settings.ini")) {
+        return false;
+    }
+    FILE *file = fopen(path, "w");
+    if (file == NULL) {
+        SDL_LogError(SDL_LOG_CATEGORY_APPLICATION, "Nao foi possivel gravar %s", path);
+        return false;
+    }
+    fprintf(file, "# Preferencias do jogador (gerado pelo menu Opcoes)\n");
+    fprintf(file, "window_width=%d\n", s->window_width);
+    fprintf(file, "window_height=%d\n", s->window_height);
+    fprintf(file, "fullscreen=%s\n", s->fullscreen ? "true" : "false");
+    fprintf(file, "vsync=%s\n", s->vsync ? "true" : "false");
+    fprintf(file, "music_volume=%d\n", s->music_volume);
+    fprintf(file, "sfx_volume=%d\n", s->sfx_volume);
+    fprintf(file, "show_debug=%s\n", s->show_debug ? "true" : "false");
+    fclose(file);
     return true;
 }

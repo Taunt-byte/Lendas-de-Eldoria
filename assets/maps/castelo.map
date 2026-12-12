@@ -1,0 +1,128 @@
+# Gerado por tools/gerar_mapas.py
+name=Castelo Sombrio
+size=44 50
+music=castelo
+ambient=80
+start=22 46
+[ground]
+ffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+ffffffffffffllfffffffpppfffffffllfffffffffff
+ffffffffffffllfffffffpppfffffffllfffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+fffffffffffffffffffffpppffffffffffffffffffff
+ffffffffffffffffffffffffffffffffffffffffffff
+[objects]
+CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC
+CCCCCCCCCCCCCCLCCCCCLCCCCLCCCCCLCCCCCCCCCCCC
+CCCCCCCCCCC...K...................CCCCCCCCCC
+CCCCCCCCCCC...........Y...........CCCCCCCCCC
+CCCCCCCCCCC........x..............CCCCCCCCCC
+CCCCCCCCCCC.......................CCCCCCCCCC
+CCCCCCCCCCC....P.............P....CCCCCCCCCC
+CCCCCCCCCCC.K.....................CCCCCCCCCC
+CCCCLCCCCCC.......................CCCCLCCCCC
+CC........................................CC
+CC.............P.............P............CC
+CC........................................CC
+CC........................................CC
+CC................x.......................CC
+CC.............P.............P............CC
+CC........................................CC
+CC........................................CC
+CC........................................CC
+CC.........CCCCCCCCC.....CCCCCCCCC........CC
+CC.........CCCCCCCCC.....CCCCCCCCC........CC
+CCCCC...CCCCCCCCCCCC.....CCCCCCCCCCCC...CCCC
+CCCCC...CLCCCCCCCCCC.....CCCCCCCCCCLC...CCCC
+CCCCCC.................................CCCCC
+CCCCCC.................................CCCCC
+CCCCCC....P.....P...........P.....P....CCCCC
+CCCCCC.................................CCCCC
+CCCCCC.................................CCCCC
+CCCCCC....P.....P...........P.....P....CCCCC
+CCCCCC.................................CCCCC
+CCCCCC.................................CCCCC
+CCCCCCCCCCCCCCCCCCCC.....CCCCCCCCCCCCCCCCCCC
+CCCCCCCCCCCCCCCCCCCC.....CCCCCCCCCCCCCCCCCCC
+CCCCCCCCCCCCCCCCCCCC.....CCCCCCCCCCCCCCCCCCC
+CCCCCCCCCCCCCCCCCCCC.....CCCCCCCCCCCCCCCCCCC
+CCCCCCCCCCCCCCCCCCCC.....CCCCCCCCCCCCCCCCCCC
+CCCCCCCCCCCCCCCCCCCC.....CCCCCCCCCCCCCCCCCCC
+CCCCCCCCCCCCCCCCCCCC.....CCCCCCCCCCCCCCCCCCC
+CCCCCCCCCCCCCCCCCLCC.....CCLCCCCCCCCCCCCCCCC
+CCCCCCCCCCCCCCC...............CCCCCCCCCCCCCC
+CCCCCCCCCCCCCCC...............CCCCCCCCCCCCCC
+CCCCCCCCCCCCCCC...............CCCCCCCCCCCCCC
+CCCCCCCCCCCCCCC...............CCCCCCCCCCCCCC
+CCCCCCCCCCCCCCC...............CCCCCCCCCCCCCC
+CCCCCCCCCCCCCCC...............CCCCCCCCCCCCCC
+CCCCCCCCCCCCCCC...............CCCCCCCCCCCCCC
+CCCCCCCCCCCCCCC...............CCCCCCCCCCCCCC
+CCCCCCCCCCCCCCC...............CCCCCCCCCCCCCC
+CCCCCCCCCCCCCCC...............CCCCCCCCCCCCCC
+CCCCCCCCCCCCCCCCCCCCC...CCCCCCCCCCCCCCCCCCCC
+CCCCCCCCCCCCCCCCCCCCC...CCCCCCCCCCCCCCCCCCCC
+[entities]
+warp 21 49 3 1 floresta 68 31 left
+chest 4 11 lamina_eldoria 1 20
+chest 39 11 super_pocao 3 21
+chest 39 17 amuleto_mago 1 22
+npc espirito 18 42
+enemy rei_sombrio 21 7
+enemy esqueleto 28 44
+enemy esqueleto 16 44
+enemy esqueleto 24 40
+enemy esqueleto 30 25
+enemy esqueleto 17 25
+enemy esqueleto 36 26
+enemy goblin 11 26
+enemy goblin 6 26
+enemy goblin 25 25
+enemy morcego 8 15
+enemy morcego 6 15
+enemy esqueleto 37 13
+enemy esqueleto 38 9

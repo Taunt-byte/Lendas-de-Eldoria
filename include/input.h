@@ -8,7 +8,6 @@
  * Modulo Input
  * Traduz teclas fisicas em ACOES do jogo. O restante do codigo nunca
  * consulta teclas diretamente: pergunta por ACTION_ATTACK, ACTION_UP etc.
- * Isso permite remapear controles e, no futuro, suportar gamepad.
  *
  * "pressed"/"released" sao acumulados entre ticks de logica, entao nenhum
  * toque de tecla se perde mesmo quando um frame nao executa update.
@@ -21,6 +20,8 @@ typedef enum InputAction {
     ACTION_RIGHT,
     ACTION_RUN,
     ACTION_ATTACK,
+    ACTION_SKILL,       /* magia (bola de fogo) */
+    ACTION_POTION,      /* pocao rapida */
     ACTION_INTERACT,
     ACTION_INVENTORY,
     ACTION_CONFIRM,
@@ -42,6 +43,9 @@ bool input_down(InputAction action);
 /* Acao foi pressionada desde o ultimo tick de logica. */
 bool input_pressed(InputAction action);
 
+/* Pressionada OU repetida pelo sistema (segurar a tecla) — para menus. */
+bool input_nav(InputAction action);
+
 /* Acao foi solta desde o ultimo tick de logica. */
 bool input_released(InputAction action);
 
@@ -52,5 +56,8 @@ void input_consume(void);
 void input_bind(InputAction action, int slot, SDL_Scancode key);
 
 const char *input_action_name(InputAction action);
+
+/* Nome da tecla principal (ex.: "J") para mostrar na interface. */
+const char *input_key_name(InputAction action);
 
 #endif /* ELDORIA_INPUT_H */

@@ -24,4 +24,7 @@ const char *paths_base(void);
  */
 bool paths_build(char *out, size_t out_size, const char *relative);
 
+/* Cria a pasta "<base>/<relativo>" se ela ainda nao existir. */
+bool paths_ensure_dir(const char *relative);
+
 #endif /* ELDORIA_PATHS_H */

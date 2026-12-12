@@ -1,0 +1,143 @@
+# Gerado por tools/gerar_mapas.py
+name=Floresta Sombria
+size=72 52
+music=floresta
+ambient=0
+start=3 25
+[ground]
+dd.d,d.dd,dddddddddddddd...,ddddddddddddddddd,ddddddddddd,dddddddddddddd
+dddddd.d,d.ddd,.d,d,,.d,dd.dd,..,ddcccd,dddd,dd.dddddd,dddd..d,dd,.dddd,
+.,d,..d.dddd.dddd,ddddd.d,ddd.dd,,dcccdd,,dd,d~~~ddd,d,dddd,ddddddd,,dd,
+d,,,ddddd,dddd,,dddd,.dddddd,ddddd,:::dddddddd,~~~ddddd..dddd,d,dddd,d,,
+.dddd,ddd,ddddddd,dd.ddd,dddddddddd:::dddddd,,d~~~d,dd.,d,,dddd,dddd.ddd
+.d,ddddddddddddddd,d,d,d.ddd.dddddd::::d,.dd,,,~~~dd.dd,d,dddddddddddddd
+dddd.dd,d,dd.d.,dddddd.d,d,ddddd,,.::::dddddddd~~~,.ddddd,d,,d,d,dddddd.
+dd.d,d.ddd.,d,dddddd,dd,ddddd.dddddd:::ddd,dd,d~~~dd.,,,dd,d,d.dd,d.ddd,
+dd,ddddd.d.,dd,ddd.,d,d,d,,ddd,d....:::d,dd,,d.~~~dd,ddddddd,ddddd,,ddd.
+.,dd.ddd.d,d,.d,d,dddd,,ddddddddd,d::::dd,d,.dd~~~d,d,,dddd,,dddddddd,dd
+,dddddddd,d,ddddddddddddd,.dddd,ddd::::d,,ddd,d~~~dddddd.d,d.ddd,,dd,ddd
+ddd,dd.d,,.,d.ddd,,dd,dddd.dd.,d.dd:::dd...,dd~~~dddd,ddd.dd,dddd,,.ddd,
+ddd.dd,ddd,dddddd.d,d,,dd,dd,dd,.,d:::ddd,,..d~~~ddd.dd.,dd,ddddddddd,,,
+ddddd,dd,dd.d.dddddd.ddd,d,,,dddddd:::d,d,ddd,~~~d,.,dddd,,,dddd.d.dd,,d
+dddddd..dddd..,,d,:d..ddd,,.d.dd.d::::ddddd,.,~~~ddd:ddd,dddddd,,,d.dd.d
+d.,d,,ddd.,dd..ddd:d,.ddd,,d.ddd,d::::d,.dd,.~~~d,,:d,ddddddddddddddd,dd
+,,dd,dd,.d,,d,,.,.:dddd,.dd.d,dddd:::ddd,ddd.~~~,dd:ddddd.,d.d,,ddddddd,
+d,ddddd.ddddddd..dd:.dd,,d,d,ddd,d:::dddd,ddd~~~dd:ddddddd.d..ddd,dddd.d
+.,dddddd.,,.ddddd,d:ddd,dd,d,ddd,d:::d.d,d.dd~~~dd:ddddd.d,ddd,d.ddddd,d
+dddddddddddd,,ddddd:,dddddddddddd,:::d.,,,ddd~~~d:,dd.dd,d,,.,d,d,dd,dd.
+ddddddddd,dddddddddd:dddddddd,..dd::::d,..,,.~~~d:d.dd,d,ddd,,,,,dd,dddd
+,ddddd,,d.ddddd,dd:::::d.,dddddddd::::,d,dd,d~~~:dd,ddd,.d,d,ddddd,.dddd
+,,d,dd,d..dd,dd:::::::::::d.,dddddd:::dd.d,.d~~=dddd,d,dd,ddddd.,,dd,d,,
+dddd.dddd,d:::::::::::::::::::dddd,:::dddd,d.~~=d,ddddd,,dddd,d.ddd.dd.d
+::::::::::::::::::::d::::::::::::::::::dddd.,d=~~,ddddd,ddddddd,dd,ddd,d
+:::::::::::::::::,,dddd,::::::::::::::::::,dd,=~~,d.dd.ddddd,,dddddd.,dd
+:::::::::::::d,dddddddddd,d,::::::::::::::::,:~~~ddddddddddd,d.dd,ddd,.d
+dddddddd,ddddddd,d,,,ddddddd:dddddddd:::::::::===.ddddd.dd,,dddd.dddd,d,
+dddd,d,,.,dd.dddddd,ddd,,ddd:ddd,ddd,.dd:::::::===::::ddddddddddd,ddd,d,
+dd,d,d,dddddddddddd,.d.dd.d:ddd,dd,dddd,dd:::::===:::::::::::::::d,ddddd
+dd,.ddd,,dd.,dd,ddd,dd.dd,:dddd,,ddd,,,ddd.,ddd===::::::::::::::::::::::
+.ddddd,d,..,d,d,d,d.ddd,d:.dddd,dddddddddd,dddd~~~d,::::::::::::::::::::
+ddddd,,,,,...dddddd,,dd,,:.d,ddddd.,,dd,d.d,,,d~~~dd,.,d:,d,dd,:::::::::
+,dddd,dddd.ddd,dddd,dddd:.,,,,,d,d.ddddd,,,dd,,~~~ddd,dd:dd,,dd..,dddddd
+dddddddd,d,d,,d.,,d,dd,:ddddddddd,dd,d.ddddd,dd~~~d,,d.d:ddd,dd,dddddddd
+ddd,d,ddd..dddd,d,ddd,:ddd,d,dddd,ddddd,ddd,ddd~~~ddd,d.:dd..dd.ddddd,dd
+,d,,dd,dddd,dddd,ddddd:,ddd,.dd.dd,dd,dddddddd~~~,.ddd,:dd.dd,dddd,,dddd
+dddd,.,d,d,ddddd,ddd,:dd,,,d,.dddddddddddddddd~~~,d,ddd:d,.ddd.ddd.dd,,,
+d,ddddddddd,,ddddddd:..dddddd,d.,,..dddd.ddddd~~~.d,,dd:dd,dddddddddd,dd
+,,dddddd,.dddd,.d,,,d,ddddd.d,,ddd,d,d,dd..ddd~~~dd,,,,:dd,d.dd.dd,ddddd
+dddddd..ddd.dd.ddd,dddd,,,,dddddd,dd,d.,ddddd~~~,dddddd:ddd,dd.ddddddd,.
+,,dd,dddd,,.ddd,d,,,dd.d,,dd,.ddddd,,,dd.dddd~~~,,dd,dd,ddd,,,.,dd,dd,dd
+ddddddd,dddd,d,d,,,,dddddddddddd,.d.dddd,d.,d~~~ddd.dd.ddd,d.d,dddddddd.
+dddd.ddd.dd,dddddd,,dd,ddd,d,d,d,d,dddddddddd~~~d,d.dd.ddd,ddd.ddddd,d,,
+ddddd,dd,d,,.d,dd,d.,,ddddd,d,,dd,,.,ddd.,ddd~~~ddd,d,dd,ddd,d,ddd,dddd,
+,ddd,,dd,dddddddd,ddddddddd,ddddddddddddd,ddd~~~,,.dddd,,dd,dddd.,d,,ddd
+d.dddddd,,.,ddd,.dd.dd,.d..,dddddddd,dd,ddddd~~~dd,ddddd,d,d,dd,ddd,,,d,
+dd,,d,d,.d,dd.,dd.dddd,d,dddddddddd,d,ddddd,d~~~d.d,,dd.ddd,dd,d,d,dd,dd
+d,,ddddddd,,d,ddddddd.ddd,d,dddddd,.ddd,,.dd.~~~ddddd.d,dd,d.d.,dd,,,ddd
+d,dddd,ddd.ddd.dddd.dddd,,.dddddd,dd,,,dd,ddd.~~~,,,.ddddddddddd.,,,.d,d
+.,dd.ddd,dd.,d.,,ddddddddd,d,,dddddddddddd.d,dddd...dddddd.dd,,d,dddd,d,
+,ddddddd..,ddddd.,ddddd,,ddddddd,ddd,d,d,d.d,ddddd.dd,ddddd,,,dd,d.dd.,d
+[objects]
+TtTtTTtTTTttTttttTtTTttTtTtTTttWWWWWWWWWWWTTTTttTTttTTTtTtTtTtTTtTtTTtTT
+TTtTtTTtttTTTTTTTttttTTtTtttTttWWWW...WWWWTtTTTttTTTTtTTttttttTtTTttTTTt
+ttt.....T.ttt.T.t.T.t.T..tt....WWWW>>>WWWW.........tt...t.m.tTtTT...t.tT
+tT.T...t...ttttTTT...tT..tt.t.........t.T.Tt.TT.........TTT.T..t.Tt..TTt
+TT.t.....T.....t..TTTt.T..t.T.T...T.......t...t....t..tt...T..tTt.....Tt
+tTtTTT..T.....TT..tTT..T...T.TtTtT.....StTT.T.t.......t.tT..tT....TT.TTt
+Tt.TT.ttTtT.tT...TT...T.tttTt.tT.t.....T.tTT...........T..T....mt..tT.tt
+tTtt.t...tT.tT.T.......tT.TTtTTT.tt.....T.....r......T..T.tT.Tt..t....Tt
+Ttm..T...mTt.T.....T.tt.t..t..Ttt........T.ttt....tt...........t.t.T..tt
+tTT.t....TT.................TT.t..T.....T.t.TTt.........T....T...t..T.Tt
+tTt..Tt...Ttt..........T..Tt..TTtT......t..t...............ttTT.......tT
+Tt...t....T.............TT.T.Tt..tt...ttTT.t..............t...TT.tTT..tt
+tTt.tT..tt..................t.t.T.T........T..............ttt.tt.T....tt
+TtTT.tT.................T.....T........tT....T............TTt.Tt...ttTTT
+TTT.T.t.T.t.................TT.........t......................T.ttt...Tt
+tT.tt.T.T.tt............ttTT.t..tT.....t.TT...............t.tT...T.t.TtT
+ttT.TT..T.TTT............t.....TT......T.T..................t.T....t..Tt
+tT.T.T.TT.TT.............TTt....Tt.....t...tT...............t...TtTT..TT
+tT.tTT..T....t.........t..T..t.T.......ttt.t..............TTr..ttt....tT
+TT..T.T.ttt.TT.......rt.Tt...t...t...tt...T.....T..........T.tTt......tt
+tTT.TTTT..Tt.T..t.....tttTTtTTT........t..t.......t.......T..T...Tt...Tt
+tT..Tt.T....T..t.........T.....T...........rT.......t..t.tt...tt....TtTt
+Tt....T.......................tt.................T.tT.....T.Tt.TTT....TT
+tTTtt.T.......................T..........T......TT.......t.......T....tt
+....................t.....................ttT....m.T.Tm.TTt..ttTt.....tT
+..................t.TtbT...................TTt.....T.T....TtTT.tt.Tt..tt
+.............T..TTTT..t..t.T................t....T....TT...t...t..T.T.Tt
+Tt.TT.T........T.T.....TT.....tt..................t.tTT.....T....tt.t.TT
+Ttr...t.TT...TtT..t.T.tT...T.t.................................t..S...Tt
+TTTttt.TTt..T..T....tT.t....t.tt.........t..........................t.tT
+TTT.tt.t..T.T...t.T..t..Tt.T...TTT...Tt.T..T.T..........................
+TtT.t...TTt.tT.TT.......t..T.ttT.t.T.TTttT.T.t..........................
+tTt.TtT..t.t....T..........ttT........tTTT..TTt...ttT..t.T.t.t..........
+tt..t.T..ttTT.Tt............t.T.Tt.t.....tTt.T.......tt......T.Tt..t.TTT
+tttt...T.Tt..t............t....T.tTtT..t..T.T.t....t........tT...t....tT
+tTT..t.t...t.T.............tTT......t..Tm.T...T...................tt.TTT
+Tt.T.TtTtTT..T.............T..T.TTtt....T..TTT...t...........TTtTt.mTtTt
+tT....TTTTTTtt.....m........t........t..TT.Ttt......................t.tT
+tTT...t.tt..................t.Tt.t.T...tt.T.......m.............t.t.T.tt
+Tt.tT.......tT...........m...T...t..t.T.ttTt.........b........T.Tt.TtTtT
+tT.t....t.tt.................T..t.Tt..t...T....................T.t..mttT
+TT....t.TTt.t..............T..ttT..T.....T.t....T............r..t..T.ttt
+tt.Tt.tt....ttt.......r.......T.........T......................T.TTT..tt
+tT..t.T...tTtT...........t.tT...Tt.TT.tt.t.t...................t.t..t.TT
+tT..T..mTT..T.TTT.......ttTTt.T.t...t.ttT..tT....t...........Tt...t.T.Tt
+tTTtT..TT.tt...m.t....T.T.T..TTT...T..tT..........t............tTtT...Tt
+TTt...Tt.t.t.t.t...Tt..t...mT.T..t..TT.TTtt.T...t..t.......Tttt.....T.tt
+tt..ttttttt....t..t...tm.....T.T.t.T...T....t.....t.ttt.......T...tt..tT
+tT......ttt.T.....tTtT.T.t......tT.TTt..ttTT..............T.T.t.t....TTT
+TT...t....T...t......TTTt....Tt.tt.Tt..T...........t..T.T.tT...T....tttt
+TTttTtTtTTTtTtTttTtTTTtttTTTTtTttttttTTTtTttTTttttTtTTttTTttTTtttttTTttT
+TTtttTTtttTttTtTttTTttTTtTTttttTTTTTTTTtTttTtTtTTTTTttTTtTTttTttTtTtttTt
+[entities]
+warp 35 1 3 2 caverna 30 41 up
+sign 39 5 Caverna Cristalina. Cuidado com os morcegos!
+warp 0 24 1 3 vila 53 19 left
+warp 71 30 1 3 castelo 22 46 up cristal
+sign 66 28 Castelo Sombrio. Uma barreira magica fecha o caminho. Apenas o Cristal de Eldoria pode rompe-la.
+chest 18 11 super_pocao 2 2
+chest 58 44 armadura_couro 1 3
+chest 52 11 pocao 3 4
+enemy slime 14 9
+enemy slime 17 18
+enemy slime 22 14
+enemy slime 14 18
+enemy slime 12 11
+enemy slime 19 17
+enemy slime 24 35
+enemy slime 19 33
+enemy slime 25 38
+enemy slime 21 34
+enemy slime 23 32
+enemy lobo 57 41
+enemy lobo 50 35
+enemy lobo 53 43
+enemy lobo 57 16
+enemy lobo 55 12
+enemy lobo 51 18
+enemy goblin 58 28
+enemy goblin 60 30
+enemy goblin 52 30
+enemy slime 30 25
+enemy slime 34 26
